@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/"
+title = "Hadi's Gym"
+version = "1.0.0"
+id = "artifacts/hadis-gym"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 21204
+
+[services.development]
+run = "pnpm --filter @workspace/hadis-gym run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/hadis-gym", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/hadis-gym/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21204"
+BASE_PATH = "/"

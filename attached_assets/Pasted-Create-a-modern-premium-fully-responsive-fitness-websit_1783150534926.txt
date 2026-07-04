@@ -1,0 +1,253 @@
+Create a modern, premium, fully responsive fitness website for a gym called "Iron Pulse Fitness".
+
+Style:
+- Dark theme with black (#0B0B0B), charcoal (#1A1A1A), white, and neon red (#FF2D2D) accents.
+- Clean, minimal, luxurious appearance.
+- Smooth scrolling.
+- Glassmorphism cards.
+- Beautiful hover animations.
+- Scroll reveal animations.
+- Modern typography (Poppins or Inter).
+- Rounded buttons.
+- Professional stock fitness images.
+- Mobile-first responsive design.
+
+Navigation Bar:
+- Sticky navbar
+- Logo on the left
+- Home
+- Programs
+- Trainers
+- Pricing
+- Blog
+- Contact
+- Join Now button
+- Mobile hamburger menu
+
+--------------------------------------------------
+HOME PAGE
+--------------------------------------------------
+
+Hero Section:
+- Large fullscreen hero image/video
+- Heading:
+  "Transform Your Body. Transform Your Life."
+- Subheading:
+  "Train with elite coaches, modern equipment, and personalized fitness programs."
+- CTA Buttons:
+  • Join Today
+  • View Programs
+- Animated statistics:
+  - 5000+ Members
+  - 25 Trainers
+  - 10 Years Experience
+  - 98% Success Rate
+
+Features Section:
+4 feature cards:
+- Strength Training
+- Weight Loss
+- Personal Coaching
+- Nutrition Guidance
+
+Why Choose Us:
+- Modern Equipment
+- Certified Trainers
+- Flexible Membership
+- Personalized Plans
+- Group Classes
+- Clean Environment
+
+Testimonials Carousel
+
+Gallery Section
+
+Call-to-action Banner
+
+--------------------------------------------------
+PROGRAMS PAGE
+--------------------------------------------------
+
+Display beautiful cards with images.
+
+Programs:
+- Strength Training
+- Bodybuilding
+- Fat Loss
+- Cardio
+- HIIT
+- CrossFit
+- Powerlifting
+- Functional Fitness
+- Yoga
+- Zumba
+
+Each card includes:
+- Image
+- Description
+- Duration
+- Difficulty
+- Trainer
+- Join Program button
+
+Include filtering by:
+- Beginner
+- Intermediate
+- Advanced
+
+--------------------------------------------------
+TRAINERS PAGE
+--------------------------------------------------
+
+Create elegant trainer profile cards.
+
+Each trainer has:
+- Professional photo
+- Name
+- Position
+- Certifications
+- Years of Experience
+- Specialization
+- Social media icons
+- View Profile button
+
+Include 8 trainers.
+
+--------------------------------------------------
+PRICING PAGE
+--------------------------------------------------
+
+Create beautiful pricing cards.
+
+Plans:
+
+Basic
+- Gym Access
+- Locker
+- Free WiFi
+
+Standard
+- Everything in Basic
+- Group Classes
+- Nutrition Guide
+
+Premium
+- Everything Included
+- Personal Trainer
+- Diet Plan
+- Priority Support
+
+Display:
+- Monthly
+- Quarterly
+- Annual toggle
+
+Highlight Premium as "Most Popular".
+
+--------------------------------------------------
+BLOG PAGE
+--------------------------------------------------
+
+Modern blog layout.
+
+Include 9 fitness articles.
+
+Each article has:
+- Cover image
+- Category
+- Date
+- Reading time
+- Title
+- Short summary
+- Read More button
+
+Categories:
+- Fitness
+- Nutrition
+- Muscle Building
+- Weight Loss
+- Motivation
+- Supplements
+
+Include search bar.
+
+Include category filters.
+
+--------------------------------------------------
+CONTACT PAGE
+--------------------------------------------------
+
+Beautiful split layout.
+
+Left side:
+- Contact Information
+- Address
+- Phone
+- Email
+- Opening Hours
+- Google Maps embed
+
+Right side:
+Contact Form:
+- Name
+- Email
+- Phone
+- Subject
+- Message
+- Submit Button
+
+Include social media icons.
+
+--------------------------------------------------
+FOOTER
+--------------------------------------------------
+
+Logo
+
+Quick Links
+
+Programs
+
+Opening Hours
+
+Newsletter Signup
+
+Instagram Gallery
+
+Copyright
+
+Social Media Icons
+
+--------------------------------------------------
+EXTRA FEATURES
+--------------------------------------------------
+
+✓ Fully Responsive
+✓ Fast Loading
+✓ Smooth Animations
+✓ Scroll-to-top button
+✓ Dark Theme
+✓ SEO Friendly
+✓ Semantic HTML
+✓ Accessible Design
+✓ Modern UI/UX
+✓ Lazy-loaded Images
+✓ Animated Counters
+✓ FAQ Section
+✓ BMI Calculator
+✓ Membership Signup Modal
+✓ Before & After Transformation Section
+✓ Download Fitness App CTA
+✓ Interactive Workout Schedule
+✓ Embedded Workout Videos
+✓ Email Newsletter Integration
+✓ Loading Animation
+✓ Sticky Navigation
+✓ Floating WhatsApp Button
+✓ Back-to-top Button
+✓ Professional Icons
+✓ Font Awesome Icons
+✓ Fully commented code
+✓ Organized file structure
+
+Use HTML5, CSS3, JavaScript (or React + Tailwind CSS if building a modern web app). Ensure the website has premium-quality visuals, polished animations, clean code, and a professional fitness brand aesthetic comparable to high-end gym websites.
